@@ -201,7 +201,7 @@
                 <h1>Tìm kiếm Tài liệu</h1>
 
                 <!-- Form tìm kiếm -->
-                <form action="SearchServlet" method="post" class="search-form">
+                <form action="SearchServlet" method="get" class="search-form">
                     <input 
                         type="text" 
                         name="keyword" 

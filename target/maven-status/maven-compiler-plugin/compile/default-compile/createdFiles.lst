@@ -1,0 +1,7 @@
+model\Document.class
+dao\DocumentDAO.class
+servlet\SearchServlet.class
+util\DBConnection.class
+servlet\DocumentDetailServlet.class
+com\mycompany\bookmanagementsystem1\JakartaRestConfiguration.class
+com\mycompany\bookmanagementsystem1\resources\JakartaEE10Resource.class

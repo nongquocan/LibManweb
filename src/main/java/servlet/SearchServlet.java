@@ -10,7 +10,7 @@ import java.util.List;
 
 @WebServlet("/SearchServlet")
 public class SearchServlet extends HttpServlet {
-    protected void doPost(HttpServletRequest request, HttpServletResponse response)
+    protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
         String keyword = request.getParameter("keyword");
         DocumentDAO dao = new DocumentDAO();
